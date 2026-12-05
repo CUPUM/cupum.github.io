@@ -15,7 +15,7 @@ links:
   website: https://www.alexandrecv.com
 bio: https://histart.umontreal.ca/repertoire-departement/professeures/professeures/in/in35215/sg/Alexandre%20Campeau-Vall%C3%A9e/
 portrait: /assets/images/people/alexandre_campeau_vallee.jpg
-img_credit: Frédérique Ménard-Aubin
+img_credit: Frédérique Ménard Aubin
 alt: Portrait of Alexandre Campeau-Vallée
 ---
 Alexandre Campeau-Vallée is a Montréal-based photographer-researcher. He holds a Master's in Environment and Sustainable Development (planning option) from Université de Montréal, where he is now pursuing a PhD in Art History through photographic research-creation on the interrelations between photography and planning at Niagara Falls.
