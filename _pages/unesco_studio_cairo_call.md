@@ -68,7 +68,7 @@ All teaching is in **English**, with facilitation in French and Arabic. The coho
 ## How to apply
 
 1. **Contact your university's contact person** (list below) to confirm that you are eligible and how the Studio counts in your program.
-2. **Send your application** to your contact person by your university's deadline December 4, as **one PDF file (5 MB max.)** containing:
+2. **Send your application** to your contact person by your university's internal deadline, as **one PDF file (5 MB max.)** containing:
    - a cover letter explaining why you want to take part
    - your CV
    - examples of your work: studio projects, essays, reports or articles (simple images are enough; no polished layout needed)
